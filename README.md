@@ -1,6 +1,6 @@
 # Hiya! Thanks for checking out :v:
 
-I'm a frontend developer with 3 years of experience in Vue.js and Nuxt. I specialize in creating responsive and pixel-perfect user interfaces from Figma designs, and integrating Vuex for state management.
+I'm a frontend developer with 4 years of experience in Vue.js and Nuxt. I specialize in creating responsive and pixel-perfect user interfaces from Figma designs, and integrating Pinia for state management.
 
 In my previous projects, I have worked on various Vue.js/Nuxt projects, including e-commerce websites like Deadstock.ca. I have experience in building complex UI designs and integrating APIs to provide a seamless user experience. I take pride in my ability to create high-quality code and delivering projects on time.
 
@@ -10,6 +10,11 @@ In addition to my technical skills, I am a team player who enjoys collaborating 
 * Vue.js
 * Nuxt.js
 * Vuex
+* Pinia
+* Tailwind
+* Shadcn
+* React
+* Next.js
 * HTML/CSS
 * Bootstrap
 * JavaScript
