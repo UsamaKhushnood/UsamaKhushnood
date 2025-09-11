@@ -23,7 +23,9 @@ In addition to my technical skills, I am a team player who enjoys collaborating 
 * and more!
 
 ## Some of my notable projects include:
+* [Sarvel](https://sarvel.com/)
 * [Novanity](https://novanityart.com/)
+* [Zuporta](https://zuporta.com/)
 * [BrightChef](https://bright-chef.com/)
 * [Deadstock.ca](https://deadstock-v2-dev.deadstock.co/): An e-commerce website built with Nuxt.js that sells limited-edition sneakers and streetwear. I was responsible for implementing the frontend design and integrating the API for whole project.
 * [Cy-b3lla](https://cy-b3lle.netlify.app/): I had the privilege of spearheading the development of CY-b3lla, an NFT showcase website for Bella Hadid. As the lead developer, I created the website from scratch using Nuxt.js, and was responsible for the entire UI design. It was an exciting opportunity to showcase my skills in both front-end development and design, and I am proud of the results we achieved as a team.
