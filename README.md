@@ -44,10 +44,6 @@ I'm a full stack developer based in Lahore, Pakistan, with 5+ years of experienc
 - **[CY-b3lla](https://cy-b3lle.netlify.app/)** — NFT showcase website, built from scratch with Nuxt.js.
 - **[SmartSign](https://www.smartsign.com/)** — Admin dashboard for a Dubai-based company (Nuxt, Vuetify, Vuex).
 
-## 📊 GitHub Stats
-
-![Usama's GitHub stats](https://github-readme-stats.vercel.app/api?username=UsamaKhushnood&show_icons=true&theme=dark)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=UsamaKhushnood&layout=compact&theme=dark)
 
 ## 📫 Let's Connect
 
